@@ -1,0 +1,4 @@
+*.exe
+*.test
+/ooxml-mcp
+.DS_Store
